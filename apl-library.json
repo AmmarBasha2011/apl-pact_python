@@ -1,20 +1,20 @@
 {
-  "name": "pact_python",
-  "package": "pact-python",
-  "version": "1.0.0",
-  "title": "مكتبة pact_python — مكتبة pact للغة APL للغة APL",
-  "description": "مكتبة pact للغة APL. كلمات عربية للغة APL تلف حزمة pact.",
-  "entry": "pact_python_funcs.py",
-  "license": "PSF-2.0",
-  "python": ">=3.9",
-  "requires": [
-    "pact-python"
-  ],
-  "libraries": [],
-  "keywords": [
-    "apl",
-    "arabic",
-    "pact_python"
-  ],
-  "homepage": "https://github.com/AmmarBasha2011/apl-pact_python"
+ "name": "pact_python",
+ "package": "pact-python",
+ "version": "1.0.0",
+ "title": "مكتبة pact_python للغة APL",
+ "description": "مكتبة pact للغة APL. كلمات عربية للغة APL تلف حزمة pact.",
+ "entry": "pact_python_funcs.py",
+ "license": "PSF-2.0",
+ "python": ">=3.9",
+ "requires": [
+  "pact-python"
+ ],
+ "libraries": [],
+ "keywords": [
+  "apl",
+  "arabic",
+  "pact_python"
+ ],
+ "homepage": "https://github.com/AmmarBasha2011/apl-pact_python"
 }
